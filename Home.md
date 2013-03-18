@@ -8,4 +8,4 @@ Development started in december 2012 and is still ongoing. You can get the code 
 
 ## Bugs and feature requests
 
-Please report bugs and add feature requests [here](https://github.com/ruleant/ariadne/issues).
+Please report bugs and add feature requests in the [issue tracker](https://github.com/ruleant/ariadne/issues).
