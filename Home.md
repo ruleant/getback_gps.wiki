@@ -1,6 +1,6 @@
 ## What?
 
-Android app for finding your way back to a previously visited location, using GPS coordinates.
+Ariadne is an android app for finding your way back to a previously visited location, using GPS coordinates.
 
 ## How to get it?
 
