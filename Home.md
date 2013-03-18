@@ -1,1 +1,9 @@
-Welcome to the ariadne wiki!
+# ariadne
+
+Android app for finding your way back to a previously visited location, using GPS coordinates.
+
+Development started in december 2012 and is still ongoing. You can get the code from the [git repository](https://github.com/ruleant/ariadne) and build the current development version.
+
+## Bugs and feature requests
+
+Please report bugs and add feature requests [here](https://github.com/ruleant/ariadne/issues).
