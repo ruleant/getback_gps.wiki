@@ -7,3 +7,11 @@ Development started in december 2012 and is still ongoing. If you can't wait to 
 ## Bugs and feature requests
 
 Please report bugs and add feature requests in the [issue tracker](https://github.com/ruleant/ariadne/issues).
+
+Requests for translations to a new language can be made here as well.
+
+## Translation
+
+You can [help translating](<http://hosted.weblate.org/projects/ariadne/strings>) the app to your onw language.
+
+Is your language not listed? Follow the instructions on the 'New language' tab on weblate or open an issue in the github tracker (see above).
