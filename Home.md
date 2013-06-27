@@ -15,3 +15,7 @@ Requests for translations to a new language can be made here as well.
 You can [help translating](<http://hosted.weblate.org/projects/ariadne/strings>) the app to your own language.
 
 Is your language not listed? Follow the instructions on the 'New language' tab on weblate or open an issue in the github tracker (see above).
+
+## Contact
+
+[Find us on Google+](https://plus.google.com/100320805089155566073)
