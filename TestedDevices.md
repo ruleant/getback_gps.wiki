@@ -1,13 +1,13 @@
-== Tested on devices
+# Tested on devices
 
-=== Smartphones
+## Smartphones
 
-Samsung Nexus S - 4.1.2 - 0.1-dev - 14 Jul 2013
-? - 2.3.6 - 0.1-dev - 
-Samsung Galaxy Ace (GT-S5830) - 2.3.5 - 0.1-dev - 13Jul2013
-Sony Ericsson Live - 2.3.4 - 0.1-dev - 13Jul2013
-Samsung Galaxy Gio - 2.3.3 - 0.1-dev - 14Jul2013
+* Samsung Nexus S - 4.1.2 - 0.1-dev - 14 Jul 2013
+* ? - 2.3.6 - 0.1-dev - 
+* Samsung Galaxy Ace (GT-S5830) - 2.3.5 - 0.1-dev - 13Jul2013
+* Sony Ericsson Live - 2.3.4 - 0.1-dev - 13Jul2013
+* Samsung Galaxy Gio - 2.3.3 - 0.1-dev - 14Jul2013
 
-=== Tablets
+## Tablets
 
-Samsung Galaxy Tab2 - 4.1.1 - 0.1-dev - 14 Jul 2013
+* Samsung Galaxy Tab2 - 4.1.1 - 0.1-dev - 14 Jul 2013
