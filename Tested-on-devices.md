@@ -1,4 +1,4 @@
-# Tested on devices
+List of Android devices this app was tested on :
 
 ## Smartphones
 
