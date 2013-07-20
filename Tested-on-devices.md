@@ -3,7 +3,7 @@ List of Android devices this app was tested on :
 ## Smartphones
 
 * Samsung Nexus S - 4.1.2 - 0.1-dev - 14Jul2013
-* ? - 2.3.6 - 0.1-dev - 15Jul2013
+* Samsung Galaxy Gio (GT-S5660) - 2.3.6 - 0.1-dev - 20Jul2013
 * Samsung Galaxy Ace (GT-S5830) - 2.3.5 - 0.1-dev - 13Jul2013
 * Sony Ericsson Live - 2.3.4 - 0.1-dev - 13Jul2013
 * Samsung Galaxy Gio - 2.3.3 - 0.1-dev - 14Jul2013
