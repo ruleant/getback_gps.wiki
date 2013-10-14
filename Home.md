@@ -18,5 +18,4 @@ Is your language not listed? Follow the instructions on the 'New language' tab o
 
 ## Contact
 
-* [Find us on Google+](https://plus.google.com/100320805089155566073)
-* [Find us on Facebook](https://www.facebook.com/ariadnegps)
+* Find us on [Google+](https://plus.google.com/100320805089155566073) and [Facebook](https://www.facebook.com/ariadnegps)
