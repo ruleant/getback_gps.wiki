@@ -8,7 +8,7 @@ alt="MainActivity, inaccurate location (0.1-dev - 29Oct2013)" width="240px" />
 <img src="https://raw.github.com/wiki/ruleant/ariadne/screenshots/ConfirmStoreLocation.png" alt="Confirm storing location popup (0.1-dev - 29Oct2013)" width="240px" />
 
 # Details
-<img src="https://raw.github.com/wiki/ruleant/ariadne/screenshots/DetailsActivity.png" alt="DetailsActivity (0.1-dev - 29Oct2013)" width="240px" />
+<img src="https://raw.github.com/wiki/ruleant/ariadne/screenshots/DetailsActivity_Network_Dest.png" alt="DetailsActivity, with network provider and destination (0.1-dev - 29Oct2013)" width="240px" />
 
 # Settings
 <img src="https://raw.github.com/wiki/ruleant/ariadne/screenshots/SettingsActivity.png" alt="SettingsActivity (0.1-dev - 29Oct2013)" width="240px" />
