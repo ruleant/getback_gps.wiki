@@ -25,4 +25,4 @@ alt="MainActivity, Destination set and using relative direction (0.1-dev - 30Oct
 <img src="https://raw.github.com/wiki/ruleant/ariadne/screenshots/Settings_Debug.png" alt="SettingsActivity : Debug level (0.1-dev - 29Oct2013)" width="200px" />
 
 # About
-<img src="https://raw.github.com/wiki/ruleant/ariadne/screenshots/AboutActivity.png" alt="AboutActivity (0.1-dev - 29Oct2013)" width="240px" />
+<img src="https://raw.github.com/wiki/ruleant/ariadne/screenshots/AboutActivity.png" alt="AboutActivity (0.1-dev - 10Nov2013)" width="240px" />
