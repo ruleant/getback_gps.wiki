@@ -25,5 +25,5 @@ Is your language not listed? Follow the instructions on the 'New language' tab o
 
 ## Contact
 
-Find us on <a href="https://plus.google.com/100320805089155566073" rel="publisher">Google+</a> and [Facebook](https://www.facebook.com/ariadne_gps).
+Find us on <a href="https://plus.google.com/100320805089155566073" rel="publisher">Google+</a> and [Facebook](http://www.facebook.com/getbackgps).
 
