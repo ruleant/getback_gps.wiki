@@ -3,10 +3,12 @@
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_noDest.png" 
 alt="MainActivity, no destination set (0.1-dev - 30Oct2013)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_inaccurate.png" 
-alt="MainActivity, inaccurate location (0.1-dev - 29Oct2013)" width="200px" />
+alt="MainActivity, inaccurate location (0.1-dev - 15Nov2013)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Move.png" alt="MainActivity, inaccurate bearing (0.1-dev - 10Nov2013)" width="200px" />
-<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest.png" 
-alt="MainActivity, Destination set and using relative direction (0.1-dev - 30Oct2013)" width="200px" />
+<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest_portrait.png" 
+alt="MainActivity, Destination set and using relative direction, portrait (0.1-dev - 15Nov2013)" width="200px" />
+<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest_landscape.png" 
+alt="MainActivity, Destination set and using relative direction, landscape (0.1-dev - 15Nov2013)" width="200px" />
 
 ## Store location popup
 
