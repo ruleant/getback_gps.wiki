@@ -8,7 +8,7 @@ alt="MainActivity, inaccurate location (0.1-dev - 15Nov2013)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest_portrait.png" 
 alt="MainActivity, Destination set and using relative direction, portrait (0.1-dev - 15Nov2013)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest_landscape.png" 
-alt="MainActivity, Destination set and using relative direction, landscape (0.1-dev - 15Nov2013)" width="200px" />
+alt="MainActivity, Destination set and using relative direction, landscape (0.1-dev - 15Nov2013)" width="300px" />
 
 ## Store location popup
 
