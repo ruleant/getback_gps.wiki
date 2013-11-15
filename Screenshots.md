@@ -27,4 +27,4 @@ alt="MainActivity, Destination set and using relative direction, landscape (0.1-
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/Settings_Debug.png" alt="SettingsActivity : Debug level (0.1-dev - 29Oct2013)" width="200px" />
 
 # About
-<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/AboutActivity.png" alt="AboutActivity (0.1-dev - 10Nov2013)" width="240px" />
+<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/AboutActivity.png" alt="AboutActivity (0.1-dev - 15Nov2013)" width="240px" />
