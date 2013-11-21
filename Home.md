@@ -23,6 +23,10 @@ You can [help translating](http://hosted.weblate.org/projects/getback_gps/string
 
 Is your language not listed? Follow the instructions on the 'New language' tab on weblate or open an issue in the github [issue tracker](https://github.com/ruleant/getback_gps/issues).
 
+## Credits and acknowledgements
+
+This app was made possible by (see [Credits](Credits))
+
 ## Contact
 
 Find us on <a href="https://plus.google.com/100320805089155566073" rel="publisher">Google+</a> and [Facebook](http://www.facebook.com/getbackgps).
