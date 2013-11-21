@@ -1,11 +1,11 @@
 ## Developers
 
-* Dieter Adriaenssens
+* [Dieter Adriaenssens](https://github.com/ruleant)
 
 ## Translators
 
-* Czech : Michal Cihar
-* Dutch : Dieter Adriaenssens
+* Czech : [Michal Čihař](https://github.com/nijel)
+* Dutch : [Dieter Adriaenssens](https://github.com/ruleant)
 
 # Acknowledgements
 
