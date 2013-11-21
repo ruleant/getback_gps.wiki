@@ -1,3 +1,5 @@
+This app was created by :
+
 ## Developers
 
 * [Dieter Adriaenssens](https://github.com/ruleant)
