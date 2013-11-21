@@ -25,7 +25,7 @@ Is your language not listed? Follow the instructions on the 'New language' tab o
 
 ## Credits and acknowledgements
 
-This app was made possible by (see [Credits](wiki/Credits))
+This app was made possible by : see [Credits](wiki/Credits).
 
 ## Contact
 
