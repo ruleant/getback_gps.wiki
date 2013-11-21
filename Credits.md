@@ -1,5 +1,3 @@
-# Credits
-
 ## Developers
 
 * Dieter Adriaenssens
