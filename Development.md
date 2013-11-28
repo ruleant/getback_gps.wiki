@@ -6,8 +6,8 @@ Setting up the development environment
 
 ## Build requirements
 
-* [Android SDK](https://developer.android.com/sdk/index.html)
-* [Maven](https://maven.apache.org) (ver. 3.1.1)
+* [Android SDK](https://developer.android.com/sdk/index.html) (API 19)
+* [Maven](https://maven.apache.org) (> 3.1.1)
 * jUnit
 * Mockito
 * used libraries
