@@ -1,4 +1,4 @@
-Setting up your development environment
+Setting up the development environment
 
 ## Get the code
 
@@ -6,8 +6,10 @@ Setting up your development environment
 
 ## Build requirements
 
-* Android SDK
-* maven3
+* [Android SDK](https://developer.android.com/sdk/index.html)
+* [Maven](https://maven.apache.org) (ver. 3.1.1)
+* jUnit
+* Mockito
 * used libraries
     * Crouton
 
