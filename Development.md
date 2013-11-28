@@ -13,10 +13,10 @@ Setting up your development environment
 
 ## Build and test the code
 
-build and test : mvn clean test
+build and test : `mvn clean test`
 
-build and test with code coverage : mvn clean test covertura:cobertura
+build and test with code coverage : `mvn clean test covertura:cobertura`
 
-build, test and deploy to an android device : mvn clean install android:deploy
+build, test and deploy to an Android device : `mvn clean install android:deploy`
 
-build, test and deploy to an android device and run the app : mvn clean install android:deploy android:run
+build, test and deploy to an Android device and run the app : `mvn clean install android:deploy android:run`
