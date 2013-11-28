@@ -9,7 +9,7 @@ Setting up your development environment
 * Android SDK
 * maven3
 * used libraries
-** Crouton
+    * Crouton
 
 ## Build and test the code
 
