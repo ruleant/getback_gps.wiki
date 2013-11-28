@@ -9,7 +9,7 @@ Then the GetBack GPS app is what you need. Store a location when you start your 
 
 ## How to get it?
 
-Development started in december 2012 and is still ongoing. If you can't wait to try it out, you can get the code from the [git repository](https://github.com/ruleant/getback_gps) and build the current development version yourself.
+Development started in december 2012 and is still ongoing. If you can't wait to try it out, you can get the code from the [git repository](https://github.com/ruleant/getback_gps) and [build the current development version](wiki/Development) yourself.
 
 ## Bugs and feature requests
 
