@@ -1,4 +1,9 @@
-# Set version
+## Merge code to release branch
+
+`git checkout release`
+`git merge master`
+
+## Set release version
 
 * In AndroidManifest.xml :
 
@@ -10,7 +15,7 @@
 
 `<version>0.1</version>` (remove "-dev")
 
-# Disable debugging
+## Disable debugging (if not done previously)
 
 * In AndroidManifest.xml :
 
@@ -24,3 +29,21 @@
      <release>true</release>
    </ configuration>
 </plugin>`
+
+## Create tag
+
+`git tag v0.1` or use github interface (vX.Y is the version/tag name)
+
+## Set next development version (in master)
+
+`git checkout master`
+
+* In AndroidManifest.xml :
+
+`android:versionCode="3"` (increment by 1)
+
+`android:versionName="0.2-dev"` (increment version)
+
+* In pom.xml
+
+`<version>0.2</version>` (increment version)
