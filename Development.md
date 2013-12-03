@@ -12,9 +12,9 @@ Setting up the development environment
 * [Maven](https://maven.apache.org) : >= 3.1.1
 * jUnit : [3.8.1](http://junit.sourceforge.net/junit3.8.1/) (plugin installed from maven repo during build)
 * [Mockito](http://code.google.com/p/mockito/) : 1.9.5 (plugin installed from maven repo during build)
-* used libraries
+* used libraries :
     * [Crouton](https://github.com/keyboardsurfer/Crouton) : 1.8.1 (installed from maven repo during build)
-* optional build tools
+* optional build tools :
     * cobertura
     * coveralls
     * checkstyle
