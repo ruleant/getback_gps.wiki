@@ -7,7 +7,7 @@
 
 * In AndroidManifest.xml :
 
-`android:versionCode="2"` (increment by 1)
+`android:versionCode="11"` (= X*1000 + Y*10 + 1, where version is vX.Y)
 
 `android:versionName="0.1"` (remove "-dev")
 
@@ -40,7 +40,7 @@
 
 * In AndroidManifest.xml :
 
-`android:versionCode="3"` (increment by 1)
+`android:versionCode="20"` (= X*1000 + Y*10 + 0, where version is vX.Y)
 
 `android:versionName="0.2-dev"` (increment version)
 
