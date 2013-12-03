@@ -6,7 +6,7 @@ Setting up the development environment
 * [Tar](https://github.com/ruleant/getback_gps/tarball/master)
 * [Zip](https://github.com/ruleant/getback_gps/zipball/master)
 
-## Build requirements
+## Build dependencies
 
 * [Android SDK](https://developer.android.com/sdk/index.html) (API 19)
 * [Maven](https://maven.apache.org) (>= 3.1.1)
