@@ -10,10 +10,10 @@ Setting up the development environment
 
 * [Android SDK](https://developer.android.com/sdk/index.html) (API 19)
 * [Maven](https://maven.apache.org) (>= 3.1.1)
-* jUnit3
-* Mockito
+* jUnit3 (plugin installed from maven repo during build)
+* Mockito (plugin installed from maven repo during build)
 * used libraries
-    * Crouton
+    * Crouton 1.8.1 (installed from maven repo during build)
 
 ## Build and test the code
 
