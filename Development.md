@@ -14,6 +14,11 @@ Setting up the development environment
 * [Mockito](http://code.google.com/p/mockito/) : 1.9.5 (plugin installed from maven repo during build)
 * used libraries
     * [Crouton](https://github.com/keyboardsurfer/Crouton) : 1.8.1 (installed from maven repo during build)
+* optional build tools
+    * cobertura
+    * coveralls
+    * checkstyle
+    * javadoc
 
 ## Build and test the code
 
