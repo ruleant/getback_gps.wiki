@@ -40,9 +40,9 @@ Requests for translations to a new language can be made here as well.
 
 ## Translation
 
-[![Translation status](http://hosted.weblate.org/widgets/getback_gps-287x66-grey.png)](http://hosted.weblate.org/engage/getback_gps/?utm_source=widget)
-
 You can [help translating](http://hosted.weblate.org/projects/getback_gps/strings) the app to your own language.
+
+[![Translation status](http://hosted.weblate.org/widgets/getback_gps-287x66-grey.png)](http://hosted.weblate.org/engage/getback_gps/?utm_source=widget)
 
 Is your language not listed? Follow the instructions on the 'New language' tab on weblate or open an issue in the github [issue tracker](https://github.com/ruleant/getback_gps/issues).
 
