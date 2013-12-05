@@ -7,6 +7,17 @@ GetBack GPS is an Open Source Android app for finding your way back to a previou
 Imagine visiting a town, going to an event or doing some hiking. When finished, you have to find your car again, or the way to the station, or any other point where you started.
 Then the GetBack GPS app is what you need. Store a location when you start your trip, and at the end of the day, use the app to find your way back to where you started.
 
+## Screenshots
+
+<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest_portrait.png"
+alt="MainActivity, Destination set and using relative direction, portrait (0.1 - 03Dec2013)" width="200px" />
+<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_atDest.png"
+alt="MainActivity, At destination (0.1.1 - 05Dec2013)" width="200px" />
+<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_noDest.png"
+alt="MainActivity, no destination set (0.1.1 - 05Dec2013)" width="200px" />
+
+More [screenshots](wiki/Screenshots).
+
 ## Features
 
 * determine location based on GPS signal, WiFi or cell phone network :
