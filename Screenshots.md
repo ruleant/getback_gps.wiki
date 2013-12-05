@@ -1,7 +1,7 @@
 # Main
 
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_noDest.png" 
-alt="MainActivity, no destination set (0.1-dev - 30Oct2013)" width="200px" />
+alt="MainActivity, no destination set (0.1.1 - 05Dec2013)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_inaccurate.png" 
 alt="MainActivity, inaccurate location (0.1 - 3Dec2013)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Move.png" alt="MainActivity, inaccurate bearing (0.1 - 03Dec2013)" width="200px" />
