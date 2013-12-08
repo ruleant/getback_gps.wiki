@@ -17,3 +17,4 @@ Thanks to several hosting services :
 * [Weblate](https://weblate.org) : hosting translation service
 * [Travis](https://travis-ci.org) : Continuous integration service : building and testing every commit
 * [Coveralls](https://coveralls.io/) : publishing test coverage
+* [F-Droid](https://f-droid.org/) : building, hosting and deploying the latest release
