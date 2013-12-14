@@ -46,7 +46,7 @@ You can [help translating](http://hosted.weblate.org/projects/getback_gps/string
 
 [![Translation status](http://hosted.weblate.org/widgets/getback_gps-287x66-grey.png)](http://hosted.weblate.org/engage/getback_gps/?utm_source=widget)
 
-Is your language not listed? Follow the instructions on the 'New translation' tab on weblate or open an issue in the github [issue tracker](https://github.com/ruleant/getback_gps/issues).
+Is your language not listed? Follow the instructions on the 'New translation' tab on Weblate or open an issue in the github [issue tracker](https://github.com/ruleant/getback_gps/issues).
 
 ## Credits and acknowledgements
 
