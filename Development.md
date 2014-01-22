@@ -2,7 +2,7 @@ Setting up the development environment
 
 ## Get the code
 
-* [Git-repo](https://github.com/ruleant/getback_gps)
+* [Git-repo](https://github.com/ruleant/getback_gps) (prefered for developers)
 * [Tar](https://github.com/ruleant/getback_gps/tarball/master)
 * [Zip](https://github.com/ruleant/getback_gps/zipball/master)
 
