@@ -1,7 +1,7 @@
 ## Merge code to release branch
 
-`git checkout release`
-`git merge master`
+* `git checkout release`
+* `git merge master`
 
 ## Set release version
 
