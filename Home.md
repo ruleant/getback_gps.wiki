@@ -50,7 +50,7 @@ Is your language not listed? Follow the instructions on the 'New translation' ta
 
 ## Credits and acknowledgements
 
-This app was made possible by : see [Credits](wiki/Credits).
+See [Credits](wiki/Credits).
 
 ## Contact
 
