@@ -51,9 +51,7 @@ Is your language not listed? Follow the instructions on the 'New translation' ta
 ## Android permissions
 
 * [ACCESS_FINE_LOCATION](https://developer.android.com/reference/android/Manifest.permission.html#ACCESS_FINE_LOCATION) :
-Used to get the current location based on a GPS signal.
-* [INTERNET](https://developer.android.com/reference/android/Manifest.permission.html#INTERNET) :
-Used to get the current location based on available WiFi or Cell phone networks.
+Used to get the current location based on a GPS signal, or available WiFi or Cell phone networks.
 
 ## Credits and acknowledgements
 
