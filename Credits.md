@@ -9,6 +9,7 @@ This app was created by :
 * Czech : [Michal Čihař](https://github.com/nijel)
 * Dutch : [Dieter Adriaenssens](https://github.com/ruleant)
 * German : Christian Orj, [Kilian Köppchen](https://github.com/stubb)
+* Romanian : [Eduard Moraru](https://github.com/Enygma2002)
 
 # Acknowledgements
 
