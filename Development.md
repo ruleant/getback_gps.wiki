@@ -24,7 +24,7 @@ Setting up the development environment
 
 build and test : `mvn clean test`
 
-build and test with code coverage : `mvn clean test cobertura:cobertura`
+build and test with code coverage : `mvn clean cobertura:cobertura`
 
 build, test and deploy to an Android device : `mvn clean install android:deploy`
 
