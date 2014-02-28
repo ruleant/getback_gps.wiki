@@ -71,5 +71,5 @@ See [Credits](wiki/Credits).
 
 ## Contact
 
-Find us on <a href="https://plus.google.com/100320805089155566073" rel="publisher">Google+</a> and [Facebook](http://www.facebook.com/getbackgps).
+Follow us on [Google+](https://plus.google.com/100320805089155566073), [Twitter](https://twitter.com/getback_gps) and [Facebook](http://www.facebook.com/getbackgps).
 
