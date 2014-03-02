@@ -16,7 +16,7 @@ Setting up the development environment
 * used libraries :
     * [Crouton](https://github.com/keyboardsurfer/Crouton) v1.8.1, Apache 2.0 (installed from maven repo during build)
 * optional build tools :
-    * cobertura v2.5.2 (> v2.6 throws an error in combination with Robolectric, see [issue #144](https://github.com/ruleant/getback_gps/issues/144))
+    * cobertura v2.5.2 (> v2.6 throws an error in combination with Robolectric, see issue [#144](https://github.com/ruleant/getback_gps/issues/144))
     * coveralls
     * checkstyle
     * javadoc
