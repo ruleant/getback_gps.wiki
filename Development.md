@@ -10,12 +10,13 @@ Setting up the development environment
 
 * [Android SDK](https://developer.android.com/sdk/index.html) (API 19)
 * [Maven](https://maven.apache.org) (>= v3.1.1)
-* jUnit [v3.8.1](http://junit.sourceforge.net/junit3.8.1/) (plugin installed from maven repo during build)
+* [jUnit](http://junit.org) v4.8.2 (plugin installed from maven repo during build)
+* [Robolectric](http://robolectric.org/) v2.2 (plugin installed from maven repo during build)
 * [Mockito](http://code.google.com/p/mockito/) v1.9.5 (plugin installed from maven repo during build)
 * used libraries :
     * [Crouton](https://github.com/keyboardsurfer/Crouton) v1.8.1, Apache 2.0 (installed from maven repo during build)
 * optional build tools :
-    * cobertura
+    * cobertura v2.5.2 (> v2.6 throws an error in combination with Robolectric)
     * coveralls
     * checkstyle
     * javadoc
