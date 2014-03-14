@@ -17,6 +17,6 @@ Thanks to several hosting services :
 
 * [Github](https://github.com) : hosting the git repo, wiki, issue tracker and webpage
 * [Weblate](https://weblate.org) : hosting translation service
-* [Travis](https://travis-ci.org) : Continuous integration service, building and testing every commit
+* [Travis CI](https://travis-ci.org) : Continuous integration service, building and testing every commit
 * [Coveralls](https://coveralls.io/) : publishing test coverage
 * [F-Droid](https://f-droid.org/) : building, hosting and deploying the latest release
