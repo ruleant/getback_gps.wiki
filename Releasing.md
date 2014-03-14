@@ -33,6 +33,7 @@
 ## Create tag
 
 `git tag v0.1` or use [github interface](https://github.com/ruleant/getback_gps/releases/new) (vX.Y is the version/tag name)
+Remember to create the tag with the release branch as base.
 
 ## Set next development version (in master)
 
