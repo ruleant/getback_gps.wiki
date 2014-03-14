@@ -23,12 +23,12 @@
 
 * In pom.xml
 
-`<plugin>
-   <artifactId>android-maven-plugin</artifactId>
-   <configuration>
-     <release>true</release>
-   </ configuration>
-</plugin>`
+    <plugin>
+       <artifactId>android-maven-plugin</artifactId>
+       <configuration>
+         <release>true</release>
+       </ configuration>
+    </plugin>
 
 ## Create tag
 
