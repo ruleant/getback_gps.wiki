@@ -27,7 +27,7 @@
        <artifactId>android-maven-plugin</artifactId>
        <configuration>
          <release>true</release>
-       </ configuration>
+       </configuration>
     </plugin>
 
 ## Create tag
