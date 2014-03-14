@@ -32,7 +32,7 @@
 
 ## Create tag
 
-`git tag v0.1` or use github interface (vX.Y is the version/tag name)
+`git tag v0.1` or use [github interface](https://github.com/ruleant/getback_gps/releases/new) (vX.Y is the version/tag name)
 
 ## Set next development version (in master)
 
