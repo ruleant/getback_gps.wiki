@@ -1,4 +1,4 @@
-This app was created by :
+This app was created by the efforts of :
 
 ## Developers
 
