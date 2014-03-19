@@ -36,6 +36,11 @@
 
 Remember to create the tag with the release branch as base.
 
+## Update Release notes on F-Droid
+
+[F-droid data repo](https://www.gitorious.org/f-droid/fdroiddata) -> metadata ->
+com.github.ruleant.getback_gps.txt
+
 ## Set next development version (in master)
 
 `git checkout master`
