@@ -9,6 +9,7 @@
 
 ## Development
 * [Set up the development environment](Development)
+* [Build time trend](Build-time-trend)
 * [Prepare a release](Releasing)
 * [Test devices](Tested-on-devices)
 
