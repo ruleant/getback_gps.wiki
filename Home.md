@@ -1,6 +1,6 @@
 [![Build Status](https://travis-ci.org/ruleant/getback_gps.svg)](https://travis-ci.org/ruleant/getback_gps)
 [![Coverage Status](https://coveralls.io/repos/ruleant/getback_gps/badge.png?branch=master)](https://coveralls.io/r/ruleant/getback_gps?branch=master)
-[![Translation status](http://hosted.weblate.org/widgets/getback_gps-status-badge.png)](http://hosted.weblate.org/engage/getback_gps/?utm_source=widget)
+[![Translation status](http://hosted.weblate.org/widgets/getback_gps-shields-badge.png)](http://hosted.weblate.org/engage/getback_gps/?utm_source=widget)
 
 ## About the app
 * [Screenshots](Screenshots)
