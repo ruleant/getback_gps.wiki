@@ -1,8 +1,3 @@
-## Merge code to release branch
-
-* `git checkout release`
-* `git merge master`
-
 ## Set release version
 
 * In AndroidManifest.xml :
@@ -14,6 +9,15 @@
 * In pom.xml
 
 `<version>0.1</version>` (remove "-dev")
+
+* In ChangeLog
+
+v0.1 (released on 13Dec2013)
+
+## Merge code to release branch
+
+* `git checkout release`
+* `git merge master`
 
 ## Disable debugging (if not done previously)
 
@@ -54,3 +58,7 @@ com.github.ruleant.getback_gps.txt
 * In pom.xml
 
 `<version>0.2</version>` (increment version)
+
+* Add to ChangeLog :
+
+v0.2 (not released yet)
