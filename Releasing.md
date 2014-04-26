@@ -7,7 +7,7 @@
 
 * In AndroidManifest.xml :
 
-`android:versionCode="11"` (= X*1000 + Y*10 + 1, where version is vX.Y)
+`android:versionCode="10"` (= X*1000 + Y*10 + Z, where version is vX.Y.Z)
 
 `android:versionName="0.1"` (remove "-dev")
 
