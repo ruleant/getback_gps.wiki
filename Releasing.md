@@ -51,7 +51,7 @@ com.github.ruleant.getback_gps.txt
 
 * In AndroidManifest.xml :
 
-`android:versionCode="20"` (= X*1000 + Y*10 + 0, where version is vX.Y)
+`android:versionCode="20"` (= X*1000 + Y*10 + Z, where version is vX.Y.Z)
 
 `android:versionName="0.2-dev"` (increment version)
 
