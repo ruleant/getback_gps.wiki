@@ -12,7 +12,7 @@
 
 * In ChangeLog
 
-`v0.1 (released on 13Dec2013)`
+`v0.1 (released on 13Dec2013)` (add release date)
 
 ## Merge code to release branch
 
