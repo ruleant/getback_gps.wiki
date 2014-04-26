@@ -12,7 +12,7 @@
 
 * In ChangeLog
 
-v0.1 (released on 13Dec2013)
+`v0.1 (released on 13Dec2013)`
 
 ## Merge code to release branch
 
@@ -61,4 +61,4 @@ com.github.ruleant.getback_gps.txt
 
 * Add to ChangeLog :
 
-v0.2 (not released yet)
+`v0.2 (not released yet)`
