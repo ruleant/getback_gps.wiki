@@ -25,10 +25,11 @@ alt="MainActivity, At destination (0.2 - 28Apr2014)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/DetailsActivity_GPS_noDest.png" alt="DetailsActivity, with GPS provider and no destination (0.1-dev - 30Oct2013)" width="200px" />
 
 # Settings
-<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/SettingsActivity.png" alt="SettingsActivity (0.1-dev - 29Oct2013)" width="200px" />
+<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/SettingsActivity.png" alt="SettingsActivity (0.2 - 28Apr2014)" width="200px" />
 ## Options
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/Settings_Time.png" alt="SettingsActivity : time based update options (0.1-dev - 29Oct2013)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/Settings_Distance.png" alt="SettingsActivity : distance based update options (0.1-dev - 29Oct2013)" width="200px" />
+<img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/Settings_Sensors.png" alt="SettingsActivity : sensor options (0.2 - 28Apr2014)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/Settings_Debug.png" alt="SettingsActivity : Debug level (0.1-dev - 29Oct2013)" width="200px" />
 
 # About
