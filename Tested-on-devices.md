@@ -3,7 +3,7 @@ List of Android devices this app was tested on :
 ## Smartphones
 
 _Brand/model - Android version - app version - date last tested_
-* LG Nexus 5 - 4.4.2 - 0.2-dev - 23Feb2014
+* LG Nexus 5 - 4.4.2 - 0.3-dev - 25May2014
 * Samsung Nexus S - 4.1.2 - 0.2-dev - 21Jan2014
 * Samsung Galaxy Gio (GT-S5660) - 2.3.6 - 0.1-dev - 20Jul2013
 * Samsung Galaxy Ace (GT-S5830) - 2.3.5 - 0.2-dev - 23Dec2013
