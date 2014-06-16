@@ -21,3 +21,4 @@ Thanks to several hosting services :
 * [Travis CI](https://travis-ci.org) : Continuous integration service, building and testing every commit
 * [Coveralls](https://coveralls.io/) : publishing test coverage
 * [F-Droid](https://f-droid.org/) : building, hosting and deploying the latest release
+* [Coverity](https://scan.coverity.com/) : static code analysis, for finding defects in the code.
