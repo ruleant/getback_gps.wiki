@@ -7,6 +7,7 @@ GetBack GPS was created by the efforts of :
 ## Translators
 
 * Czech : [Michal Čihař](https://github.com/nijel)
+* Danish : [Jan Madsen](https://github.com/jsmakaayb)
 * Dutch : [Dieter Adriaenssens](https://github.com/ruleant)
 * German : Christian Orj, [Kilian Köppchen](https://github.com/stubb)
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002)
