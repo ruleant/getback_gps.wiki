@@ -10,6 +10,7 @@ GetBack GPS was created by the efforts of :
 * Danish : [Jan Madsen](https://github.com/jsmakaayb)
 * Dutch : [Dieter Adriaenssens](https://github.com/ruleant)
 * German : Christian Orj, [Kilian Köppchen](https://github.com/stubb)
+* Portuguese (Brazil) : Zoé Junior
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002)
 
 # Acknowledgements
