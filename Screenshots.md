@@ -3,15 +3,15 @@
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_noDest.png" 
 alt="MainActivity, no destination set (0.2 - 28Apr2014)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_inaccurate.png" 
-alt="MainActivity, inaccurate location (0.2 - 28Apr2014)" width="200px" />
+alt="MainActivity, inaccurate location (0.3 - 07Jul2014)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Move_portrait.png"
-alt="MainActivity, inaccurate bearing, portrait (0.2 - 28Apr2014)" width="200px" />
+alt="MainActivity, inaccurate bearing, portrait (0.3 - 07Jul2014)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest_portrait.png" 
-alt="MainActivity, Destination set and using relative direction, portrait (0.2 - 28Apr2014)" width="200px" />
+alt="MainActivity, Destination set and using relative direction, portrait (0.3 - 07Jul2014)" width="200px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Move_landscape.png"
-alt="MainActivity, inaccurate bearing, landscape (0.2 - 28Apr2014)" width="300px" />
+alt="MainActivity, inaccurate bearing, landscape (0.3 - 07Jul2014)" width="300px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest_landscape.png" 
-alt="MainActivity, Destination set and using relative direction, landscape (0.2 - 28Apr2014)" width="300px" />
+alt="MainActivity, Destination set and using relative direction, landscape (0.3 - 07Jul2014)" width="300px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_atDest.png" 
 alt="MainActivity, At destination (0.2 - 28Apr2014)" width="200px" />
 
