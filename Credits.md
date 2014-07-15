@@ -12,6 +12,7 @@ GetBack GPS was created by the efforts of :
 * Dutch : [Dieter Adriaenssens](https://github.com/ruleant)
 * French : [Pierre Barre](https://github.com/skyice) and an anonymous contributor
 * German : Christian Orj, [Kilian Köppchen](https://github.com/stubb)
+* Italian : [Matteo Regazzi](https://github.com/mregazzi)
 * Portuguese (Brazil) : Zoé Junior
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002)
 
