@@ -9,6 +9,7 @@ Setting up the development environment
 ## Build dependencies
 
 * [Android SDK](https://developer.android.com/sdk/index.html) (API 19)
+* Java (OpenJDK 7 or Oracle JDK 8)
 * [Maven](https://maven.apache.org) (>= v3.1.1)
 * [jUnit](http://junit.org) v4.8.2 (plugin installed from maven repo during build)
 * [Robolectric](http://robolectric.org/) v2.2 (plugin installed from maven repo during build)
