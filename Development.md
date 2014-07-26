@@ -31,11 +31,13 @@ _This step only needs to be done once when installing the Android SDK for the fi
 
 Due to license issues, the Android API is not available in the central Maven repository. One of the solutions is to install the required Android API to your local Maven repo (usually located in `~/.m2/repository`).
 
-This script will install a tool to deploy the SDK : 
+This script will install a tool to deploy the SDK and deploy the required version to the local Maven repo : 
 
 `.utility/deploy-sdk-to-m2-repo.sh`
 
-`ANDROID_HOME` should be defined and point to the location of the Android SDK folder.
+- The required Android SDK (see requirements above) should be installed before running this script.
+- `ANDROID_HOME` should be defined and point to the location of the Android SDK folder.
+
 
 ## Build and test the code
 
