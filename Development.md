@@ -9,6 +9,7 @@ Setting up the development environment
 ## Build dependencies
 
 * [Android SDK](https://developer.android.com/sdk/index.html) (API 19)
+* Android Build tools (20.0.0)
 * Java (OpenJDK 7 or Oracle JDK 8)
 * [Maven](https://maven.apache.org) (>= v3.1.1) or [Gradle](http://www.gradle.org/) (1.10)
 * [jUnit](http://junit.org) v4.8.2 (plugin installed from maven repo during build)
