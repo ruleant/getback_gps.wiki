@@ -23,6 +23,21 @@ Setting up the development environment
     * checkstyle
     * javadoc
 
+## Deploy Android SDK to local maven repo
+
+**Only required when building with Maven!**
+
+**This step only needs to be done once when installing the Android SDK for the first time, or when updating the SDK to a newer version.
+
+Due to license issues, the Android API is not available in the central Maven repository. One of the solutions is to install the required Android API to your local Maven repo (usually located in `~/.m2/repository`).
+
+This script will install a tool to deploy the SDK : 
+
+`cd /tmp/`
+`.utility/deploy-sdk-to-m2-repo.sh`
+
+`ANDROID_HOME` should be defined and point to the location of the Android SDK folder.
+
 ## Build and test the code
 
 build and test : `mvn clean test` or `./gradlew clean check`
