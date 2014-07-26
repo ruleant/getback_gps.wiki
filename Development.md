@@ -10,7 +10,7 @@ Setting up the development environment
 
 * [Android SDK](https://developer.android.com/sdk/index.html) (API 19)
 * Java (OpenJDK 7 or Oracle JDK 8)
-* [Maven](https://maven.apache.org) (>= v3.1.1)
+* [Maven](https://maven.apache.org) (>= v3.1.1) or [Gradle](http://www.gradle.org/) (1.10)
 * [jUnit](http://junit.org) v4.8.2 (plugin installed from maven repo during build)
 * [Robolectric](http://robolectric.org/) v2.2 (plugin installed from maven repo during build)
 * [Mockito](http://code.google.com/p/mockito/) v1.9.5 (plugin installed from maven repo during build)
@@ -24,7 +24,7 @@ Setting up the development environment
 
 ## Build and test the code
 
-build and test : `mvn clean test`
+build and test : `mvn clean test` or `./gradlew clean check`
 
 build and test with code coverage : `mvn clean cobertura:cobertura`
 
