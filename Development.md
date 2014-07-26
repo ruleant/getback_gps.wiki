@@ -33,8 +33,7 @@ Due to license issues, the Android API is not available in the central Maven rep
 
 This script will install a tool to deploy the SDK : 
 
-`cd /tmp/
-.utility/deploy-sdk-to-m2-repo.sh`
+`.utility/deploy-sdk-to-m2-repo.sh`
 
 `ANDROID_HOME` should be defined and point to the location of the Android SDK folder.
 
