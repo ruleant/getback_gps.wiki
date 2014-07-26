@@ -35,7 +35,7 @@ This script will install a tool to deploy the SDK and deploy the required versio
 
 `.utility/deploy-sdk-to-m2-repo.sh`
 
-- The required Android SDK (see requirements above) should be installed before running this script.
+- The required Android SDK (see [dependencies](https://github.com/ruleant/getback_gps/wiki/Development#build-dependencies) for the correct version) should be installed before running this script.
 - `ANDROID_HOME` should be defined and point to the location of the Android SDK folder.
 
 
