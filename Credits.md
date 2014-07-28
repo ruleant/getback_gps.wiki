@@ -15,6 +15,7 @@ GetBack GPS was created by the efforts of :
 * Italian : [Matteo Regazzi](https://github.com/mregazzi)
 * Portuguese (Brazil) : Zoé Junior
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002)
+* Spanish : alunacast38 and Swyter
 
 # Acknowledgements
 
