@@ -48,3 +48,5 @@ build and test with code coverage : `mvn clean cobertura:cobertura`
 build, test and deploy to an Android device : `mvn clean install android:deploy`
 
 build, test and deploy to an Android device and run the app : `mvn clean install android:deploy android:run`
+
+To disable Unit tests in maven, run with `-DskipTests=true`
