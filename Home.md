@@ -16,5 +16,5 @@
 
 ## Contact
 
-Follow us on [Google+](https://plus.google.com/100320805089155566073), [Twitter](https://twitter.com/getback_gps), [Ohloh](https://www.ohloh.net/p/getback_gps) and [Facebook](http://www.facebook.com/getbackgps).
+Follow us on [Google+](https://plus.google.com/100320805089155566073), [Twitter](https://twitter.com/getback_gps), [OpenHub](https://www.openhub.net/p/getback_gps) and [Facebook](http://www.facebook.com/getbackgps).
 
