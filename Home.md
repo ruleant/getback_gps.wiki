@@ -16,6 +16,5 @@
 
 ## Contact
 
-Follow us on [Google+](https://plus.google.com/100320805089155566073), [Twitter](https://twitter.com/getback_gps), [OpenHub](https://www.openhub.net/p/getback_gps) and [Facebook](http://www.facebook.com/getbackgps).
-You can join the [developers mailing list](http://groups.google.co.uk/d/forum/getback-gps-developers).
+Follow us on [Google+](https://plus.google.com/100320805089155566073), [Twitter](https://twitter.com/getback_gps), [OpenHub](https://www.openhub.net/p/getback_gps) and [Facebook](http://www.facebook.com/getbackgps), or join the [developers mailing list](http://groups.google.co.uk/d/forum/getback-gps-developers).
 
