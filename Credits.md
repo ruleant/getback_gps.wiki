@@ -6,6 +6,7 @@ GetBack GPS was created by the efforts of :
 
 ## Translators
 
+* Belarusian : Kastuś Kašenia
 * Chinese (Traditional) : Ezjerry Liao
 * Czech : [Michal Čihař](https://github.com/nijel)
 * Danish : [Jan Madsen](https://github.com/jsmakaayb)
