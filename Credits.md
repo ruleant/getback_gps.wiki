@@ -7,6 +7,7 @@ GetBack GPS was created by the efforts of :
 ## Translators
 
 * Belarusian : Kastuś Kašenia
+* Catalan : [Josep Constanti](https://github.com/jconstanti)
 * Chinese (Traditional) : Ezjerry Liao
 * Czech : [Michal Čihař](https://github.com/nijel)
 * Danish : [Jan Madsen](https://github.com/jsmakaayb)
@@ -15,7 +16,7 @@ GetBack GPS was created by the efforts of :
 * German : Christian Orj, [Kilian Köppchen](https://github.com/stubb)
 * Italian : [Matteo Regazzi](https://github.com/mregazzi)
 * Korean : Cho Bkwon
-* Portuguese (Brazil) : Zoé Junior
+* Portuguese (Brazil) : Zoé Junior, Camila dos Santos Souza
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002)
 * Spanish : [alunacast38](https://github.com/alunacast38), [Swyter](https://github.com/Swyter) and [J.S.Sebastian](https://github.com/jsseb)
 
