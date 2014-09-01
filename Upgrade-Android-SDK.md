@@ -29,3 +29,8 @@
 
 `compileSdkVersion 20`
 `buildToolsVersion "20.0.0"`
+
+
+# Execute deploy script to install Android jar to local maven repo
+
+`.utility/deploy-sdk-to-m2-repo.sh`
