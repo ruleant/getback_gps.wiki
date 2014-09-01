@@ -27,5 +27,5 @@
 
 - build.gradle
 
-    compileSdkVersion 20
-    buildToolsVersion "20.0.0"
+`compileSdkVersion 20`
+`buildToolsVersion "20.0.0"`
