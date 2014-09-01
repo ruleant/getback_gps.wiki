@@ -1,10 +1,10 @@
 # Files to change when upgrading Android SDK 
 
-## android-xx
-
 - .utility/deploy-sdk-to-m2-repo.sh
+
 `# only deploy SDK 4.4W (API 20)
 mvn clean install -pl platforms/android-20`
+
 - .travis.yml
 
 `- echo "y" | android update sdk -a --filter tools,platform-tools,build-tools-20.0.0,android-20 --no-ui --force`
@@ -24,6 +24,7 @@ mvn clean install -pl platforms/android-20`
 </dependency>`
 
 - build.gradle
+
 `compileSdkVersion 20
 buildToolsVersion "20.0.0"`
 
