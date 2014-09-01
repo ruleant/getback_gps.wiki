@@ -18,17 +18,14 @@
 `<!-- platform or api level (api level 20 = platform 4.4W) -->`
 `<platform>20</platform>`
 
-`   <dependency>
-      <groupId>android</groupId>
-      <artifactId>android</artifactId>
-      <version>4.4W_r1</version>
-      <scope>provided</scope>
-    </dependency>`
+` <dependency>`
+`   <groupId>android</groupId>`
+`   <artifactId>android</artifactId>`
+`   <version>4.4W_r1</version>`
+`   <scope>provided</scope>`
+` </dependency>`
 
 - build.gradle
 
     compileSdkVersion 20
     buildToolsVersion "20.0.0"
-
-
-
