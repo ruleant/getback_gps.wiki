@@ -2,8 +2,8 @@
 
 - .utility/deploy-sdk-to-m2-repo.sh
 
-    # only deploy SDK 4.4W (API 20)
-    mvn clean install -pl platforms/android-20
+`# only deploy SDK 4.4W (API 20)`
+`mvn clean install -pl platforms/android-20`
 
 - .travis.yml
 
@@ -15,10 +15,10 @@
 
 - pom.xml
 
-    <!-- platform or api level (api level 20 = platform 4.4W) -->
-    <platform>20</platform>
+`<!-- platform or api level (api level 20 = platform 4.4W) -->`
+`<platform>20</platform>`
 
-    <dependency>
+`   <dependency>
       <groupId>android</groupId>
       <artifactId>android</artifactId>
       <version>4.4W_r1</version>
