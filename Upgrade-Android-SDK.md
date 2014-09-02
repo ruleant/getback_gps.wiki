@@ -4,7 +4,7 @@
 
 `android update sdk`
 
-* command line
+* or directly from command line
 
 `android update sdk -a --filter build-tools-20.0.0,android-20 --no-ui`
 
