@@ -1,18 +1,8 @@
-## Upgrade Android SDK
+When a upgrading Android SDK, several files should be updated and committed to git repo.
 
-* Using interactive Android SDK manager
+In every build environment, the newest Android SDK needs to be installed and deployed to maven repo.
 
-`android update sdk`
-
-* or directly from command line
-
-`android update sdk -a --filter build-tools-20.0.0,android-20 --no-ui`
-
-## Execute deploy script to install Android jar to local maven repo
-
-`.utility/deploy-sdk-to-m2-repo.sh`
-
-## Files to change when upgrading Android SDK 
+## Files to change when upgrading Android SDK
 
 - .utility/deploy-sdk-to-m2-repo.sh
 
@@ -43,3 +33,17 @@
 
 `compileSdkVersion 20`
 `buildToolsVersion "20.0.0"`
+
+## Upgrade Android SDK
+
+* Using interactive Android SDK manager
+
+`android update sdk`
+
+* or directly from command line
+
+`android update sdk -a --filter build-tools-20.0.0,android-20 --no-ui`
+
+## Execute deploy script to install Android jar to local maven repo
+
+`.utility/deploy-sdk-to-m2-repo.sh`
