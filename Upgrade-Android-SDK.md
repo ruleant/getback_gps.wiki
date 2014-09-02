@@ -1,4 +1,18 @@
-# Files to change when upgrading Android SDK 
+## Upgrade Android SDK
+
+* Using interactive Android SDK manager
+
+`android update sdk`
+
+* command line
+
+`android update sdk -a --filter build-tools-20.0.0,android-20 --no-ui`
+
+## Execute deploy script to install Android jar to local maven repo
+
+`.utility/deploy-sdk-to-m2-repo.sh`
+
+## Files to change when upgrading Android SDK 
 
 - .utility/deploy-sdk-to-m2-repo.sh
 
@@ -29,8 +43,3 @@
 
 `compileSdkVersion 20`
 `buildToolsVersion "20.0.0"`
-
-
-# Execute deploy script to install Android jar to local maven repo
-
-`.utility/deploy-sdk-to-m2-repo.sh`
