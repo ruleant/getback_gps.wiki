@@ -10,6 +10,7 @@
 
 ## Development
 * [Set up the development environment](Development)
+* [Upgrade Android SDK](Upgrade-Android-SDK)
 * [Build status](Build-status)
 * [Prepare a release](Releasing)
 * [Test devices](Tested-on-devices)
