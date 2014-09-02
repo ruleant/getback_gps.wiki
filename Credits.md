@@ -12,7 +12,7 @@ GetBack GPS was created by the efforts of :
 * Czech : [Michal Čihař](https://github.com/nijel)
 * Danish : [Jan Madsen](https://github.com/jsmakaayb)
 * Dutch : [Dieter Adriaenssens](https://github.com/ruleant)
-* French : [Pierre Barre](https://github.com/skyice), [Calinou](https://github.com/Calinou) and an anonymous contributor
+* French : [Pierre Barre](https://github.com/skyice), [Calinou](https://github.com/Calinou), [Nam](https://github.com/ldmpub) and an anonymous contributor
 * German : Christian Orj, [Kilian Köppchen](https://github.com/stubb)
 * Italian : [Matteo Regazzi](https://github.com/mregazzi)
 * Korean : Cho Bkwon
