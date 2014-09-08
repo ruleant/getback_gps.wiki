@@ -34,7 +34,7 @@ In every build environment, the newest Android SDK needs to be installed and dep
 `compileSdkVersion 20`
 `buildToolsVersion "20.0.0"`
 
-- [wiki page with dependencies](Development)
+- [wiki page with dependencies](Development#build-dependencies)
 
 ## Upgrade Android SDK
 
