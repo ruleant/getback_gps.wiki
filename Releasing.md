@@ -56,7 +56,7 @@ Remember to create the tag with the release branch as base.
 
 * In pom.xml
 
-`<version>0.2</version>` (increment version)
+`<version>0.2-dev</version>` (increment version)
 
 * Add to ChangeLog :
 
