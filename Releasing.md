@@ -14,6 +14,16 @@
 
 `v0.1 (released on 13Dec2013)` (add release date)
 
+* In README.md
+
+- `release-v0.4-blue.svg` (increment version)
+- update features
+
+* In index.html (gh-pages branch)
+
+- `release-v0.4-blue.svg` (increment version)
+- update features
+
 ## Merge code to release branch
 
 * `git checkout release`
@@ -43,6 +53,8 @@ Remember to create the tag with the release branch as base.
 ## Update Release notes on F-Droid
 
 [F-droid data repo](https://gitlab.com/fdroid/fdroiddata/blob/master/metadata/com.github.ruleant.getback_gps.txt)
+- features
+- languages
 
 ## Set next development version (in master)
 
