@@ -15,14 +15,12 @@
 `v0.1 (released on 13Dec2013)` (add release date)
 
 * In README.md
-
-- `release-v0.4-blue.svg` (increment version)
-- update features
+  - `release-v0.4-blue.svg` (increment version)
+  - update features
 
 * In index.html (gh-pages branch)
-
-- `release-v0.4-blue.svg` (increment version)
-- update features
+  - `release-v0.4-blue.svg` (increment version)
+  - update features
 
 ## Merge code to release branch
 
