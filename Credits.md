@@ -20,6 +20,7 @@ GetBack GPS was created by the efforts of :
 * Portuguese (Brazil) : Zoé Junior, Camila dos Santos Souza
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002), [Radulescu Razvan](https://github.com/razor74)
 * Russian : Олег Нощенко
+* Sardinian : Lu Ca
 * Spanish : [alunacast38](https://github.com/alunacast38), [Swyter](https://github.com/Swyter) and [J.S.Sebastian](https://github.com/jsseb)
 
 # Acknowledgements
