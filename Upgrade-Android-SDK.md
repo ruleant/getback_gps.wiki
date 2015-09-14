@@ -11,7 +11,10 @@ In every build environment, the newest Android SDK needs to be installed and dep
 
 - .travis.yml
 
-`- echo "y" | android update sdk -a --filter tools,platform-tools,build-tools-20.0.0,android-20 --no-ui --force`
+`android:
+   components:
+     - android-23
+     - build-tools-23.0.1`
 
 - AndroidManifest.xml
 
