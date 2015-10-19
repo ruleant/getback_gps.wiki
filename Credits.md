@@ -19,6 +19,7 @@ GetBack GPS was created by the efforts of :
 * Italian : [Matteo Regazzi](https://github.com/mregazzi)
 * Japanese : [naofum](https://github.com/naofum) and [J.S.Sebastian](https://github.com/jsseb)
 * Korean : Cho Bkwon
+* Polish : Dominik Danelski
 * Portuguese (Brazil) : Zoé Junior, Camila dos Santos Souza
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002), [Radulescu Razvan](https://github.com/razor74)
 * Russian : Олег Нощенко
