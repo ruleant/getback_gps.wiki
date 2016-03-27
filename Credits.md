@@ -9,6 +9,7 @@ GetBack GPS was created by the efforts of :
 * Belarusian : Kastuś Kašenia, [Viktar Palstsiuk](https://github.com/unomano)
 * Catalan : [Josep Constanti](https://github.com/jconstanti)
 * Chinese (Traditional) : Ezjerry Liao
+* Chinese (China) : [YFdyh000](https://github.com/YFdyh000)
 * Croatian : Dag Velovic
 * Czech : [Michal Čihař](https://github.com/nijel)
 * Danish : [Jan Madsen](https://github.com/jsmakaayb)
