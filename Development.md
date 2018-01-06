@@ -11,6 +11,8 @@ Setting up the development environment
 * [Android SDK](https://developer.android.com/sdk/index.html) (API 23) -> Check the [system requirements](https://developer.android.com/sdk/index.html)
 * Android Build tools (23.0.1)
 * Java (OpenJDK 7 or Oracle JDK 8)
+* [Vagrant](https://www.vagrantup.com/) (>= 2.0)
+* [VirtualBox](https://www.virtualbox.org/) (>= 5.2)
 * [Maven](https://maven.apache.org) (>= v3.1.1) or [Gradle](http://www.gradle.org/) (1.10)
 * [jUnit](http://junit.org) v4.8.2 (plugin installed from maven repo during build)
 * [Robolectric](http://robolectric.org/) v2.2 (plugin installed from maven repo during build)
@@ -45,7 +47,7 @@ build and test : `mvn clean test` or `./gradlew clean check`
 
 build and test with code coverage : `mvn clean cobertura:cobertura`
 
-build, test and deploy to an Android device : `mvn clean install android:deploy`
+build, test and deploy to an Android device : `mvn clean install android:deploy` or `./gradlew installDebug`
 
 build, test and deploy to an Android device and run the app : `mvn clean install android:deploy android:run`
 
