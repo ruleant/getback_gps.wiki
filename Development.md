@@ -52,3 +52,37 @@ build, test and deploy to an Android device : `mvn clean install android:deploy`
 build, test and deploy to an Android device and run the app : `mvn clean install android:deploy android:run`
 
 To disable Unit tests in maven, run with `-DskipTests=true`
+
+## Enable debug mode for an android device
+
+### Lookup vendor id and product id
+
+```
+ubuntu@ubuntu-xenial:~$ lsusb
+Bus 001 Device 002: ID 18d1:4ee2 Google Inc. Nexus 4 (debug)
+```
+In this example, _vendor id_ is '18d1', _product id_ is '4ee2'.
+
+### Add vendor id and product id to udev rules
+
+in _/etc/udev/rules.d/51-android.rules_
+
+```
+SUBSYSTEM=="usb", ATTR{idVendor}=="18d1", MODE="4ee2", GROUP="plugdev"
+```
+
+
+### Add vendor id and product id to vagrant setup
+
+To make the android device available in the vagrant environment : 
+
+in _Vagrantfile_
+
+```
+  config.vm.provider "virtualbox" do |v|
+    v.customize ["modifyvm", :id, "--usb", "on"]
+    v.customize ["modifyvm", :id, "--usbehci", "on"]
+    v.customize ['usbfilter', 'add', '0', '--target', :id, '--name', 'Google Inc. Nexus 4 (debug)', '--vendorid', '0x18d1', '--productid', '0x4ee2']
+  end
+
+```
