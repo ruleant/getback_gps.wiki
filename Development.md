@@ -82,7 +82,7 @@ in _Vagrantfile_
 ```
   config.vm.provider "virtualbox" do |v|
     v.customize ["modifyvm", :id, "--usb", "on"]
-    v.customize ["modifyvm", :id, "--usbehci", "on"]
+    v.customize ["modifyvm", :id, "--usbxhci", "on"]
     v.customize ['usbfilter', 'add', '0', '--target', :id, '--name', 'Google Inc. Nexus 4 (debug)', '--vendorid', '0x18d1', '--productid', '0x4ee2']
   end
 
