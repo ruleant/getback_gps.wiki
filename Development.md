@@ -65,12 +65,13 @@ In this example, _vendor id_ is '18d1', _product id_ is '4ee2'.
 
 ### Add vendor id and product id to udev rules
 
-in _/etc/udev/rules.d/51-android.rules_
+in _provisioning/files/51-android.rules_
 
 ```
 SUBSYSTEM=="usb", ATTR{idVendor}=="18d1", MODE="4ee2", GROUP="plugdev"
 ```
 
+and run `vagrant provision` to install the _51-android.rules_ file to _/etc/udev/rules.d/_
 
 ### Add vendor id and product id to vagrant setup
 
