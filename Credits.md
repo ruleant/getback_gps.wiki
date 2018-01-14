@@ -14,14 +14,16 @@ GetBack GPS was created by the efforts of :
 * Czech : [Michal Čihař](https://github.com/nijel)
 * Danish : [Jan Madsen](https://github.com/jsmakaayb)
 * Dutch : [Dieter Adriaenssens](https://github.com/ruleant)
+* Estonian : Kristjan Räts
 * French : [Pierre Barre](https://github.com/skyice), [Calinou](https://github.com/Calinou), [Nam](https://github.com/ldmpub), Олег Нощенко and an anonymous contributor
 * German : Christian Orj, [Kilian Köppchen](https://github.com/stubb)
 * Hindi : [Atul Pratap Singh](https://github.com/zixtor)
 * Italian : [Matteo Regazzi](https://github.com/mregazzi)
 * Japanese : [naofum](https://github.com/naofum) and [J.S.Sebastian](https://github.com/jsseb)
 * Korean : Cho Bkwon
-* Polish : Dominik Danelski
+* Polish : [Dominik Danelski](https://github.com/Etua)
 * Portuguese (Brazil) : Zoé Junior, Camila dos Santos Souza
+* Norwegian Bokmål : [Allan Nordhøy](https://github.com/comradekingu)
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002), [Radulescu Razvan](https://github.com/razor74)
 * Russian : Олег Нощенко
 * Sardinian : Lu Ca
