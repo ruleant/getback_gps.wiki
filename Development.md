@@ -9,7 +9,7 @@ Setting up the development environment
 ## Build dependencies
 
 * [Android SDK](https://developer.android.com/sdk/index.html) (API 23) -> Check the [system requirements](https://developer.android.com/sdk/index.html)
-* Android Build tools (23.0.1)
+* Android Build tools (28.0.3)
 * Java (OpenJDK 8 or Oracle JDK 8)
 * [Vagrant](https://www.vagrantup.com/) (>= 2.0)
 * [VirtualBox](https://www.virtualbox.org/) (>= 5.2)
