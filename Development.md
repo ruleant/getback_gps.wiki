@@ -43,7 +43,7 @@ This script will install a tool to deploy the SDK and deploy the required versio
 
 ## Build and test the code
 
-build and test : `mvn clean test` or `./gradlew clean check`
+build and test : `mvn clean test` or `./gradlew clean assemble`
 
 build and test with code coverage : `mvn clean cobertura:cobertura`
 
