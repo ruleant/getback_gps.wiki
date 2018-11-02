@@ -22,7 +22,7 @@ GetBack GPS was created by the efforts of :
 * Japanese : [naofum](https://github.com/naofum) and [J.S.Sebastian](https://github.com/jsseb)
 * Korean : Cho Bkwon
 * Norwegian Bokmål : [Allan Nordhøy](https://github.com/comradekingu)
-* Polish : [Dominik Danelski](https://github.com/Etua)
+* Polish : [Dominik Danelski](https://github.com/Etua), WaldiS
 * Portuguese (Brazil) : Zoé Junior, Camila dos Santos Souza
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002), [Radulescu Razvan](https://github.com/razor74)
 * Russian : Олег Нощенко
