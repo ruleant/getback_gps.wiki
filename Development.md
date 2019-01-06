@@ -8,12 +8,12 @@ Setting up the development environment
 
 ## Build dependencies
 
-* [Android SDK](https://developer.android.com/sdk/index.html) (API 26) -> Check the [system requirements](https://developer.android.com/sdk/index.html)
-* Android Build tools (28.0.3)
+* [Android SDK](https://developer.android.com/sdk/index.html) (API 28) -> Check the [system requirements](https://developer.android.com/sdk/index.html)
+* Android Build tools (v28.0.3)
 * Java (OpenJDK 8 or Oracle JDK 8)
-* [Vagrant](https://www.vagrantup.com/) (>= 2.0)
-* [VirtualBox](https://www.virtualbox.org/) (>= 5.2)
-* [Maven](https://maven.apache.org) (>= v3.1.1) or [Gradle](http://www.gradle.org/) (1.10)
+* [Vagrant](https://www.vagrantup.com/) (>= v2.0)
+* [VirtualBox](https://www.virtualbox.org/) (>= v5.2)
+* [Maven](https://maven.apache.org) (>= v3.1.1) or [Gradle](http://www.gradle.org/) (v4.6), with Android for Gradle plugin (v3.2.1)
 * [jUnit](http://junit.org) v4.8.2 (plugin installed from maven repo during build)
 * [Robolectric](http://robolectric.org/) v2.2 (plugin installed from maven repo during build)
 * [Mockito](http://code.google.com/p/mockito/) v1.9.5 (plugin installed from maven repo during build)
