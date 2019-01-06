@@ -11,14 +11,12 @@ In every build environment, the newest Android SDK needs to be installed and dep
 
 - .travis.yml
 
-`android:
+```
+android:
    components:
-     - android-23
-     - build-tools-23.0.1`
-
-- AndroidManifest.xml
-
-`android:targetSdkVersion="20"`
+     - android-28
+     - build-tools-28.0.3
+```
 
 - pom.xml
 
@@ -34,8 +32,18 @@ In every build environment, the newest Android SDK needs to be installed and dep
 
 - build.gradle
 
-`compileSdkVersion 20`
-`buildToolsVersion "20.0.0"`
+```
+android {
+    compileSdkVersion 28
+    buildToolsVersion "28.0.3"
+
+    defaultConfig {
+[..]
+        targetSdkVersion 28
+    }
+[..]
+}
+```
 
 - [wiki page with dependencies](Development#build-dependencies)
 
@@ -47,7 +55,7 @@ In every build environment, the newest Android SDK needs to be installed and dep
 
 * or directly from command line
 
-`android update sdk -a --filter build-tools-20.0.0,android-20 --no-ui`
+`android update sdk -a --filter build-tools-28.0.3,android-28 --no-ui`
 
 ## Execute deploy script to install Android jar to local maven repo
 
