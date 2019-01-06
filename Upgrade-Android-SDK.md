@@ -6,8 +6,10 @@ In every build environment, the newest Android SDK needs to be installed and dep
 
 - .utility/deploy-sdk-to-m2-repo.sh
 
-`# only deploy SDK 4.4W (API 20)`
-`mvn clean install -pl platforms/android-20`
+```
+# only deploy SDK 4.4W (API 20)
+mvn clean install -pl platforms/android-20
+```
 
 - .travis.yml
 
@@ -20,15 +22,17 @@ android:
 
 - pom.xml
 
-`<!-- platform or api level (api level 20 = platform 4.4W) -->`
-`<platform>20</platform>`
+```
+<!-- platform or api level (api level 20 = platform 4.4W) -->
+<platform>20</platform>
 
-` <dependency>`
-`   <groupId>android</groupId>`
-`   <artifactId>android</artifactId>`
-`   <version>4.4W_r1</version>`
-`   <scope>provided</scope>`
-` </dependency>`
+ <dependency>
+   <groupId>android</groupId>
+   <artifactId>android</artifactId>
+   <version>4.4W_r1</version>
+   <scope>provided</scope>
+ </dependency>
+```
 
 - build.gradle
 
