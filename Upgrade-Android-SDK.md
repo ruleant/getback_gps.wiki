@@ -49,6 +49,16 @@ android {
 }
 ```
 
+- provisioning/playbook.yml
+
+```
+    android_packages:
+      - "tools"
+      - "platform-tools"
+      - "build-tools;28.0.3"
+      - "platforms;android-28"
+```
+
 - [wiki page with dependencies](Development#build-dependencies)
 
 ## Upgrade Android SDK
@@ -59,7 +69,7 @@ android {
 
 * or directly from command line
 
-`android update sdk -a --filter build-tools-28.0.3,android-28 --no-ui`
+`${ANDROID\_HOME}/tools/bin/sdkmanager "build-tools;28.0.3" "platforms;android-28"`
 
 ## Execute deploy script to install Android jar to local maven repo
 

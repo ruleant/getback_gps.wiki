@@ -11,8 +11,10 @@ Setting up the development environment
 * [Android SDK](https://developer.android.com/sdk/index.html) (API 28) -> Check the [system requirements](https://developer.android.com/sdk/index.html)
 * Android Build tools (v28.0.3)
 * Java (OpenJDK 8 or Oracle JDK 8)
-* [Vagrant](https://www.vagrantup.com/) (>= v2.0)
-* [VirtualBox](https://www.virtualbox.org/) (>= v5.2)
+* for the Vagrant-based build environment :
+  * [Vagrant](https://www.vagrantup.com/) (>= v2.0)
+  * [VirtualBox](https://www.virtualbox.org/) (>= v5.2)
+  * [Ansible](https://www.ansible.com/) (v1.8)
 * [Maven](https://maven.apache.org) (>= v3.1.1) or [Gradle](http://www.gradle.org/) (v4.6), with Android for Gradle plugin (v3.2.1)
 * [jUnit](http://junit.org) v4.8.2 (plugin installed from maven repo during build)
 * [Robolectric](http://robolectric.org/) v2.2 (plugin installed from maven repo during build)
@@ -40,6 +42,33 @@ This script will install a tool to deploy the SDK and deploy the required versio
 - The required Android SDK (see [build dependencies](#build-dependencies) for the correct version) should be installed before running this script.
 - `ANDROID_HOME` should be defined and point to the location of the Android SDK folder.
 
+## Setup the Vagrant build environment
+
+### Create/start the Vagrant box
+
+In the root of the getback\_gps project :
+
+```
+vagrant up
+```
+
+The first time 'vagrant up' is started, the vagrant box is created. This can take several minutes, depending on your speed of your internet connection and the speed of your machine.
+
+Every other time, 'vagrant up' launches the already provisioned Virtual box.
+
+### Connect to the Vagrant box
+
+After starting the Vagrant box (with 'vagrant up'), you can login to the Vagrant VirtualBox. From the root of the getback\_gps project :
+
+```
+23:12 $ vagrant ssh
+Welcome to Ubuntu 16.04.5 LTS (GNU/Linux 4.4.0-141-generic x86_64)
+
+vagrant@ubuntu-xenial:~$ cd /vagrant/
+vagrant@ubuntu-xenial:/vagrant$
+```
+
+The getback\_gps project folder is mounted in /vagrant folder inside the Vagrant Virtualbox.
 
 ## Build and test the code
 
@@ -61,6 +90,7 @@ To disable Unit tests in maven, run with `-DskipTests=true`
 ubuntu@ubuntu-xenial:~$ lsusb
 Bus 001 Device 002: ID 18d1:4ee2 Google Inc. Nexus 4 (debug)
 ```
+
 In this example, _vendor id_ is '18d1', _product id_ is '4ee2'.
 
 ### Add vendor id and product id to udev rules
