@@ -117,3 +117,7 @@ in _Vagrantfile_
   end
 
 ```
+
+### Debugging adb connections
+
+https://stackoverflow.com/questions/25614067/android-studio-recognizes-physical-device-as-null
