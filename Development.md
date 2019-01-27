@@ -117,6 +117,9 @@ in _Vagrantfile_
   end
 
 ```
+### Enable PTP transfer mode
+
+On the Android device, enable Debug mode and PTP transfer mode.
 
 ### Debugging adb connections
 
