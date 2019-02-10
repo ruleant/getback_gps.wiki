@@ -6,10 +6,6 @@
 
 `android:versionName="0.1"` (remove "-dev")
 
-* In pom.xml
-
-`<version>0.1</version>` (remove "-dev")
-
 * In ChangeLog
 
 `v0.1 (released on 13Dec2013)` (add release date)
@@ -33,15 +29,6 @@
 
 `<application android:debuggable="false">`
 
-* In pom.xml
-
-     `<plugin>
-        <artifactId>android-maven-plugin</artifactId>
-        <configuration>
-          <release>true</release>
-        </configuration>
-     </plugin>`
-
 ## Create tag
 
 `git tag v0.1` or use [github interface](https://github.com/ruleant/getback_gps/releases/new) (vX.Y is the version/tag name)
@@ -63,10 +50,6 @@ Remember to create the tag with the release branch as base.
 `android:versionCode="20"` (= X*1000 + Y*10 + Z, where version is vX.Y.Z)
 
 `android:versionName="0.2-dev"` (increment version)
-
-* In pom.xml
-
-`<version>0.2-dev</version>` (increment version)
 
 * Add to ChangeLog :
 
