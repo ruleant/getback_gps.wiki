@@ -3,11 +3,11 @@
 Used to get the current location based on a GPS signal, or available WiFi or Cell phone networks.
 
 ### Sensors
-* Getting a geolocation
+#### Getting a geolocation
  * android.hardware.location (required)
- *  android.hardware.location.network (required)
+ * android.hardware.location.network (required)
  * android.hardware.location.gps (required)
-* Getting an accurate orientation
+#### Getting an accurate orientation
  * android.hardware.sensor.compass (used if available)
  * android.hardware.sensor.gyroscope (used if available)
 
