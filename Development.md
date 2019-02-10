@@ -15,7 +15,7 @@ Setting up the development environment
   * [Vagrant](https://www.vagrantup.com/) (>= v2.0)
   * [VirtualBox](https://www.virtualbox.org/) (>= v5.2)
   * [Ansible](https://www.ansible.com/) (v1.8)
-* [Maven](https://maven.apache.org) (>= v3.1.1) or [Gradle](http://www.gradle.org/) (v4.6), with Android for Gradle plugin (v3.2.1)
+* [Gradle](http://www.gradle.org/) (v4.6), with Android for Gradle plugin (v3.2.1)
 * [jUnit](http://junit.org) v4.8.2 (plugin installed from maven repo during build)
 * [Robolectric](http://robolectric.org/) v2.2 (plugin installed from maven repo during build)
 * [Mockito](http://code.google.com/p/mockito/) v1.9.5 (plugin installed from maven repo during build)
@@ -26,21 +26,6 @@ Setting up the development environment
     * coveralls
     * checkstyle
     * javadoc
-
-## Deploy Android SDK to local maven repo
-
-**Only required when building with Maven!**
-
-_This step only needs to be done once when installing the Android SDK for the first time, or when updating the SDK to a newer version._
-
-Due to license issues, the Android API is not available in the central Maven repository. One of the solutions is to install the required Android API to your local Maven repo (usually located in `~/.m2/repository`).
-
-This script will install a tool to deploy the SDK and deploy the required version to the local Maven repo : 
-
-`.utility/deploy-sdk-to-m2-repo.sh`
-
-- The required Android SDK (see [build dependencies](#build-dependencies) for the correct version) should be installed before running this script.
-- `ANDROID_HOME` should be defined and point to the location of the Android SDK folder.
 
 ## Setup the Vagrant build environment
 
@@ -72,15 +57,11 @@ The getback\_gps project folder is mounted in /vagrant folder inside the Vagrant
 
 ## Build and test the code
 
-build and test : `mvn clean test` or `./gradlew clean assemble`
+build and test : `./gradlew clean assemble`
 
-build and test with code coverage : `mvn clean cobertura:cobertura`
+build and test with code coverage : `mvn clean cobertura:cobertura` (maven was removed, still needs to be ported to gradle)
 
-build, test and deploy to an Android device : `mvn clean install android:deploy` or `./gradlew installDebug`
-
-build, test and deploy to an Android device and run the app : `mvn clean install android:deploy android:run`
-
-To disable Unit tests in maven, run with `-DskipTests=true`
+build, test and deploy to an Android device : `./gradlew installDebug`
 
 ## Enable debug mode for an android device
 
