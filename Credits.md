@@ -3,6 +3,7 @@ GetBack GPS was created by the efforts of :
 ## Developers
 
 * [Dieter Adriaenssens](https://github.com/ruleant)
+* [Timotheos Constambeys](https://github.com/constambeys) : PR #181
 
 ## Translators
 
@@ -29,6 +30,8 @@ GetBack GPS was created by the efforts of :
 * Russian : Олег Нощенко
 * Sardinian : Lu Ca, [asereze](https://github.com/asereze)
 * Spanish : [alunacast38](https://github.com/alunacast38), [Swyter](https://github.com/Swyter) and [J.S.Sebastian](https://github.com/jsseb)
+* Turkish : [Mesut Akcan](https://github.com/akcansoft)
+* Ukrainian : Oleksiy
 
 # Acknowledgements
 
