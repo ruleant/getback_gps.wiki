@@ -3,7 +3,7 @@ GetBack GPS was created by the efforts of :
 ## Developers
 
 * [Dieter Adriaenssens](https://github.com/ruleant)
-* [Timotheos Constambeys](https://github.com/constambeys) : PR #181
+* [Timotheos Constambeys](https://github.com/constambeys) : PR [#181](https://github.com/ruleant/getback_gps/pull/181)
 
 ## Translators
 
