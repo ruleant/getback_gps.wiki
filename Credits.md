@@ -11,27 +11,32 @@ GetBack GPS was created by the efforts of :
 * Belarusian : Kastuś Kašenia, [Viktar Palstsiuk](https://github.com/unomano), [Viktar Vaŭčkievič](https://github.com/victorenator)
 * Catalan : [Josep Constanti](https://github.com/jconstanti)
 * Chinese (Traditional) : Ezjerry Liao
-* Chinese (China) : [YFdyh000](https://github.com/YFdyh000)
-* Croatian : Dag Velovic
+* Chinese (China) : [YFdyh000](https://github.com/YFdyh000), tao wang
+* Croatian : Dag Velovic, [milotype](https://github.com/milotype)
 * Czech : [Michal Čihař](https://github.com/nijel)
 * Danish : [Jan Madsen](https://github.com/jsmakaayb)
 * Dutch : [Dieter Adriaenssens](https://github.com/ruleant)
 * Estonian : Kristjan Räts
-* French : [Pierre Barre](https://github.com/skyice), [Calinou](https://github.com/Calinou), [Nam](https://github.com/ldmpub), Олег Нощенко and an anonymous contributor
-* German : Christian Orj, [Kilian Köppchen](https://github.com/stubb), [Silvério Santos](https://github.com/SantosSi)
+* French : [Pierre Barre](https://github.com/skyice), [Calinou](https://github.com/Calinou), [Nam](https://github.com/ldmpub), Олег Нощенкоi, [Nathan Bonnemains](https://github.com/NathanBnm) and an anonymous contributor
+* German : Christian Orj, [Kilian Köppchen](https://github.com/stubb), [Silvério Santos](https://github.com/SantosSi), Martin Beer, Jeannette L, Oliver
+* Hebrew : [Yaron Shahrabani](https://github.com/yarons)
 * Hindi : [Atul Pratap Singh](https://github.com/zixtor)
-* Italian : [Matteo Regazzi](https://github.com/mregazzi)
+* Hungarian : [Balázs Úr](https://github.com/urbalazs)
+* Italian : [Matteo Regazzi](https://github.com/mregazzi), Jeannette L
 * Japanese : [naofum](https://github.com/naofum) and [J.S.Sebastian](https://github.com/jsseb)
+* Kabyle :  [MozillaKab](https://github.com/mozillakab)
 * Korean : Cho Bkwon
 * Norwegian Bokmål : [Allan Nordhøy](https://github.com/comradekingu)
-* Polish : [Dominik Danelski](https://github.com/Etua), WaldiS
-* Portuguese (Brazil) : Zoé Junior, Camila dos Santos Souza
+* Persian : [AbbasBHF](https://github.com/AbbasBHF)
+* Polish : [Dominik Danelski](https://github.com/Etua), WaldiS, [biesiadamich](https://github.com/biesiadamich), Szylu
+* Portuguese : [Silvério Santos](https://github.com/SantosSi)
+* Portuguese (Brazil) : Zoé Junior, Camila dos Santos Souza, [Wellington Uemura](https://github.com/wtuemura)
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002), [Radulescu Razvan](https://github.com/razor74)
-* Russian : Олег Нощенко
-* Sardinian : Lu Ca, [asereze](https://github.com/asereze)
+* Russian : Олег Нощенко, [KovalevArtem](https://github.com/KovalevArtem)
+* Sardinian : Lu Ca, [asereze](https://github.com/asereze), Ajeje Brazorf
 * Spanish : [alunacast38](https://github.com/alunacast38), [Swyter](https://github.com/Swyter) and [J.S.Sebastian](https://github.com/jsseb)
 * Turkish : [Mesut Akcan](https://github.com/akcansoft)
-* Ukrainian : Oleksiy
+* Ukrainian : Oleksiy, [Olexandr Nesterenko](https://github.com/burunduk)
 
 # Acknowledgements
 
