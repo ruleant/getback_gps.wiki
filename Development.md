@@ -104,4 +104,10 @@ On the Android device, enable Debug mode and PTP transfer mode.
 
 ### Debugging adb connections
 
-https://stackoverflow.com/questions/25614067/android-studio-recognizes-physical-device-as-null
+```
+vagrant@ubuntu-xenial:/vagrant$ adb devices -l
+List of devices attached
+ZY224J75HS             device usb:2-1 product:payton model:moto_x4 device:payton transport_id:1
+```
+
+More info in : https://stackoverflow.com/questions/25614067/android-studio-recognizes-physical-device-as-null
