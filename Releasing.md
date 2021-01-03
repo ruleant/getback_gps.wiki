@@ -15,8 +15,8 @@
 
 ## Add release notes, update features and available languages
 
-* In _fastlane/metadata/android/en-US/changelogs/<versioncode>.txt_ (max. 500 bytes)
-  - release notes (summarized Changelog, see below for Release notes on Github Release)
+* In _fastlane/metadata/android/en-US/changelogs/VersionCode.txt_ (max. 500 bytes)
+  - release notes (summarized Changelog, see below [Release notes on Github](https://github.com/ruleant/getback_gps/wiki/Releasing#create-release-notes))
 
 * In _fastlane/metadata/android/en-US/full_description.txt_
   - update features
@@ -67,7 +67,7 @@ Check [Changelog](https://github.com/ruleant/getback_gps/blob/master/ChangeLog) 
 
 Get it on [F-droid](https://f-droid.org/packages/com.github.ruleant.getback_gps/)!
 ```
-(use this also in the fastlane release notes in _fastlane/metadata/android/en-US/changelogs/<versioncode>.txt_)
+(use this also in the fastlane release notes in _fastlane/metadata/android/en-US/changelogs/VersionCode.txt_)
 
 ## Update website
 
