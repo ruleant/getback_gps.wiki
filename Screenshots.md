@@ -7,11 +7,11 @@ alt="MainActivity, inaccurate location (0.3 - 07Jul2014)" width="150px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Move_portrait.png"
 alt="MainActivity, inaccurate bearing, portrait (0.3 - 07Jul2014)" width="150px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest_portrait.png" 
-alt="MainActivity, Destination set and using relative direction, portrait (0.3 - 07Jul2014)" width="150px" />
+alt="MainActivity, Destination set and using relative direction, portrait (0.7 - 16Jan2021)" width="150px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Move_landscape.png"
 alt="MainActivity, inaccurate bearing, landscape (0.3 - 07Jul2014)" width="300px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_Dest_landscape.png" 
-alt="MainActivity, Destination set and using relative direction, landscape (0.3 - 07Jul2014)" width="300px" />
+alt="MainActivity, Destination set and using relative direction, landscape (0.7 - 16Jan2021)" width="300px" />
 <img src="https://raw.github.com/wiki/ruleant/getback_gps/screenshots/MainActivity_atDest.png" 
 alt="MainActivity, At destination (0.3 - 10Jul2014)" width="150px" />
 
