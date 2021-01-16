@@ -8,8 +8,8 @@ Setting up the development environment
 
 ## Build dependencies
 
-* [Android SDK](https://developer.android.com/sdk/index.html) (API 28) -> Check the [system requirements](https://developer.android.com/sdk/index.html)
-* Android Build tools (v28.0.3)
+* [Android SDK](https://developer.android.com/sdk/index.html) (API 30) -> Check the [system requirements](https://developer.android.com/sdk/index.html)
+* Android Build tools (v30.0.3)
 * Java (OpenJDK 8 or Oracle JDK 8)
 * for the Vagrant-based build environment :
   * [Vagrant](https://www.vagrantup.com/) (>= v2.0)
