@@ -34,7 +34,7 @@ GetBack GPS was created by the efforts of :
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002), [Radulescu Razvan](https://github.com/razor74)
 * Russian : Олег Нощенко, [KovalevArtem](https://github.com/KovalevArtem)
 * Sardinian : Lu Ca, [asereze](https://github.com/asereze), Ajeje Brazorf
-* Spanish : [alunacast38](https://github.com/alunacast38), [Swyter](https://github.com/Swyter) and [J.S.Sebastian](https://github.com/jsseb)
+* Spanish : [alunacast38](https://github.com/alunacast38), [Swyter](https://github.com/Swyter), [J.S.Sebastian](https://github.com/jsseb), [badlop](https://github.com/badlop)
 * Turkish : [Mesut Akcan](https://github.com/akcansoft)
 * Ukrainian : Oleksiy, [Olexandr Nesterenko](https://github.com/burunduk)
 
