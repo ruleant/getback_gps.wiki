@@ -15,12 +15,13 @@ Setting up the development environment
   * [Vagrant](https://www.vagrantup.com/) (>= v2.0)
   * [VirtualBox](https://www.virtualbox.org/) (>= v5.2)
   * [Ansible](https://www.ansible.com/) (v1.8)
-* [Gradle](http://www.gradle.org/) (v6.8), with Android for Gradle plugin (v4.4.1)
-* [jUnit](http://junit.org) v5.7.0 (plugin is installed during gradle build)
-* [android-junit](https://github.com/mannodermaus/android-junit5) v1.7.0 (plugin is installed during gradle build)
-* [Mockito](http://code.google.com/p/mockito/) v1.9.5 (plugin installed from maven repo during build)
+* [Gradle](http://www.gradle.org/) (v6.8), with Android for Gradle plugin (v4.4.1))
 * used libraries :
     * [Crouton](https://github.com/keyboardsurfer/Crouton) v1.8.1, Apache 2.0 (library is installed during gradle build)
+* unit test libraries:
+    * [jUnit](http://junit.org) v5.7.0 (plugin is installed during gradle build)
+    * [android-junit](https://github.com/mannodermaus/android-junit5) v1.7.0 (plugin is installed during gradle build)
+    * [Mockito](https://site.mockito.org/) v2.21.0 (plugin is installed during gradle build
 * optional build tools :
     * jacoco (plugin is installed during gradle build)
     * coveralls-jacoco v1.2.7 (plugin is installed during gradle build)
