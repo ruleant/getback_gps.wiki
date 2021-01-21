@@ -67,6 +67,13 @@ publish coverage report to Coveralls : `./gradlew coverallsJacoco` (requires COV
 
 build and deploy to an Android device : `./gradlew clean installDebug`
 
+### Test results
+
+- test report `build/reports/tests/testReleaseUnitTest/index.html`
+- test coverage report jacoco : `build/reports/jacoco/jacocoTestReportRelease/html/index.html`
+- [test coverage report on Coveralls](https://coveralls.io/github/ruleant/getback_gps)
+
+
 ## Enable debug mode for an android device
 
 ### Lookup vendor id and product id
