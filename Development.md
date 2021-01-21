@@ -21,7 +21,7 @@ Setting up the development environment
 * unit test libraries:
     * [jUnit](http://junit.org) v5.7.0 (plugin is installed during gradle build)
     * [android-junit](https://github.com/mannodermaus/android-junit5) v1.7.0 (plugin is installed during gradle build)
-    * [Mockito](https://site.mockito.org/) v2.21.0 (plugin is installed during gradle build
+    * [Mockito](https://site.mockito.org/) v3.7.7 (plugin is installed during gradle build
 * optional build tools :
     * jacoco (plugin is installed during gradle build)
     * coveralls-jacoco v1.2.7 (plugin is installed during gradle build)
