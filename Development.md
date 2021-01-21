@@ -57,11 +57,13 @@ The getback\_gps project folder is mounted in /vagrant folder inside the Vagrant
 
 ## Build and test the code
 
-build and test : `./gradlew clean assemble`
+build and run unit tests : `./gradlew clean test`
 
-build and test with code coverage : `mvn clean cobertura:cobertura` (maven was removed, still needs to be ported to gradle)
+build and run unit tests + lint : `./gradlew clean check`
 
-build, test and deploy to an Android device : `./gradlew installDebug`
+build and test with code coverage report : `./gradlew clean test jacocoTestReport`
+
+build and deploy to an Android device : `./gradlew clean installDebug`
 
 ## Enable debug mode for an android device
 
