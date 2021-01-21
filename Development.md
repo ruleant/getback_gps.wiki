@@ -16,16 +16,15 @@ Setting up the development environment
   * [VirtualBox](https://www.virtualbox.org/) (>= v5.2)
   * [Ansible](https://www.ansible.com/) (v1.8)
 * [Gradle](http://www.gradle.org/) (v6.8), with Android for Gradle plugin (v4.4.1)
-* [jUnit](http://junit.org) v4.8.2 (plugin installed from maven repo during build)
-* [Robolectric](http://robolectric.org/) v2.2 (plugin installed from maven repo during build)
+* [jUnit](http://junit.org) v5.7.0 (plugin is installed during gradle build)
+* [android-junit](https://github.com/mannodermaus/android-junit5) v1.7.0 (plugin is installed during gradle build)
 * [Mockito](http://code.google.com/p/mockito/) v1.9.5 (plugin installed from maven repo during build)
 * used libraries :
-    * [Crouton](https://github.com/keyboardsurfer/Crouton) v1.8.1, Apache 2.0 (installed from maven repo during build)
+    * [Crouton](https://github.com/keyboardsurfer/Crouton) v1.8.1, Apache 2.0 (library is installed during gradle build)
 * optional build tools :
-    * cobertura-maven-plugin v2.5.2 (>= v2.6 throws an error in combination with Robolectric, see issue [#144](https://github.com/ruleant/getback_gps/issues/144))
-    * coveralls
-    * checkstyle
-    * javadoc
+    * jacoco (plugin is installed during gradle build)
+    * coveralls-jacoco v1.2.7 (plugin is installed during gradle build)
+    * javadoc (plugin is installed during gradle build)
 
 ## Setup the Vagrant build environment
 
@@ -62,6 +61,8 @@ build and run unit tests : `./gradlew clean test`
 build and run unit tests + lint : `./gradlew clean check`
 
 build and test with code coverage report : `./gradlew clean test jacocoTestReport`
+
+publish coverage report to Coveralls : `./gradlew coverallsJacoco` (requires COVERALLS_REPO_TOKEN env variable)
 
 build and deploy to an Android device : `./gradlew clean installDebug`
 
