@@ -20,7 +20,7 @@ GetBack GPS was created by the efforts of :
 * French : [Pierre Barre](https://github.com/skyice), [Calinou](https://github.com/Calinou), [Nam](https://github.com/ldmpub), Олег Нощенкоi, [Nathan Bonnemains](https://github.com/NathanBnm) and an anonymous contributor
 * German : Christian Orj, [Kilian Köppchen](https://github.com/stubb), [Silvério Santos](https://github.com/SantosSi), Martin Beer, Jeannette L, Oliver
 * Hebrew : [Yaron Shahrabani](https://github.com/yarons)
-* Hindi : [Atul Pratap Singh](https://github.com/zixtor)
+* Hindi : [Atul Pratap Singh](https://github.com/zixtor), Dormin
 * Hungarian : [Balázs Úr](https://github.com/urbalazs)
 * Italian : [Matteo Regazzi](https://github.com/mregazzi), Jeannette L
 * Japanese : [naofum](https://github.com/naofum) and [J.S.Sebastian](https://github.com/jsseb)
