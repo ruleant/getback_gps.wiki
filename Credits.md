@@ -8,6 +8,7 @@ GetBack GPS was created by the efforts of :
 ## Translators
 
 * Arabic : [TWINS DZ](https://github.com/twins16)
+* Basque : Hur Ezeiza Zaldua
 * Belarusian : Kastuś Kašenia, [Viktar Palstsiuk](https://github.com/unomano), [Viktar Vaŭčkievič](https://github.com/victorenator)
 * Catalan : [Josep Constanti](https://github.com/jconstanti)
 * Chinese (Traditional) : Ezjerry Liao
@@ -23,20 +24,21 @@ GetBack GPS was created by the efforts of :
 * Hindi : [Atul Pratap Singh](https://github.com/zixtor), Dormin
 * Hungarian : [Balázs Úr](https://github.com/urbalazs)
 * Italian : [Matteo Regazzi](https://github.com/mregazzi), Jeannette L
+* Indonesian : [Reza](https://github.com/rezaalmanda)
 * Japanese : [naofum](https://github.com/naofum) and [J.S.Sebastian](https://github.com/jsseb)
 * Kabyle :  [MozillaKab](https://github.com/mozillakab)
 * Korean : Cho Bkwon
 * Norwegian Bokmål : [Allan Nordhøy](https://github.com/comradekingu)
-* Persian : [AbbasBHF](https://github.com/AbbasBHF)
+* Persian : [AbbasBHF](https://github.com/AbbasBHF), عبدالرئوف عابدی
 * Polish : [Dominik Danelski](https://github.com/Etua), WaldiS, [biesiadamich](https://github.com/biesiadamich), Szylu
-* Portuguese : [Silvério Santos](https://github.com/SantosSi)
-* Portuguese (Brazil) : Zoé Junior, Camila dos Santos Souza, [Wellington Uemura](https://github.com/wtuemura)
+* Portuguese : [Silvério Santos](https://github.com/SantosSi), [laralem](https://github.com/laralem)
+* Portuguese (Brazil) : Zoé Junior, Camila dos Santos Souza, [Wellington Uemura](https://github.com/wtuemura), [laralem](https://github.com/laralem)
 * Romanian : [Eduard Moraru](https://github.com/Enygma2002), [Radulescu Razvan](https://github.com/razor74)
-* Russian : Олег Нощенко, [KovalevArtem](https://github.com/KovalevArtem)
+* Russian : Олег Нощенко, [KovalevArtem](https://github.com/KovalevArtem), Чтабс
 * Sardinian : Lu Ca, [asereze](https://github.com/asereze), Ajeje Brazorf
 * Spanish : [alunacast38](https://github.com/alunacast38), [Swyter](https://github.com/Swyter), [J.S.Sebastian](https://github.com/jsseb), [badlop](https://github.com/badlop)
 * Turkish : [Mesut Akcan](https://github.com/akcansoft)
-* Ukrainian : Oleksiy, [Olexandr Nesterenko](https://github.com/burunduk)
+* Ukrainian : Oleksiy, [Olexandr Nesterenko](https://github.com/burunduk), Tymofii Lytvynenko
 
 # Acknowledgements
 
