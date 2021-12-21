@@ -109,6 +109,18 @@ in _Vagrantfile_
   end
 
 ```
+### Add user to vboxusers
+Make sure the user starting vagrant belongs to the vboxusers group
+```
+$ groups $USER
+john : adm cdrom sudo dip plugdev lpadmin sambashare
+
+$ sudo usermod -a -G vboxusers $USER
+
+$ groups $USER
+john : adm cdrom sudo dip plugdev lpadmin sambashare vboxusers
+```
+
 ### Enable PTP transfer mode
 
 On the Android device, enable Debug mode and PTP transfer mode.
